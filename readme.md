@@ -11,16 +11,6 @@ A **Biblioteca Carne de Gaivota** é um sistema de gerenciamento de acervo desen
 * **Controle de Empréstimos e Devoluções:** Registro de saída e retorno de exemplares, atualizando o status do acervo automaticamente.
 * **Busca no Acervo:** Pesquisa rápida de obras por título, autor ou categoria.
 
-
-## Lista
-- Opção 1
-- Opção 2
-
-## Lista ordenada
-1. Um
-2. Dois
-3. Três
-
 ## Links
 [Nome do Link] (https://www.google.com)
 [Google] (https://www.google.com)
