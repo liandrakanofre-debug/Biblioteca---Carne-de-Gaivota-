@@ -12,7 +12,7 @@ A **Biblioteca Carne de Gaivota** é um sistema de gerenciamento de acervo desen
 * **Busca no Acervo:** Pesquisa rápida de obras por título, autor ou categoria.
 
 ## Links
-[Nome do Link] (https://www.google.com)
+[Nome do Link] (https://www.google.com (https://colab.research.google.com/drive/1rEap7ZnehtyWa6OHc1Xpv6SxpLZnGYWK#scrollTo=YQRcQ2QZaR79))
 [Google] (https://www.google.com)
 
 ## Imagens
