@@ -16,4 +16,4 @@ A **Biblioteca Carne de Gaivota** é um sistema de gerenciamento de acervo desen
 
 ## Imagens
 ![Print do código do projeto](codigo.png)
-![Print do código do projeto](imagem.png)
+
